@@ -146,23 +146,3 @@ image_url | character varying | optional
 <p data-start="3594" data-end="3673" class="">SQLModel uses Pydantic models for validation and SQLAlchemy ORM under the hood.</p>
 </li>
 </ul>
-<hr data-start="3675" data-end="3678" class="">
-<h2 data-start="3680" data-end="3707" class="">📌 Adding to GitHub Wiki</h2>
-<p data-start="3709" data-end="3750" class="">To add this document to your GitHub Wiki:</p>
-<ol data-start="3752" data-end="3901">
-<li data-start="3752" data-end="3791" class="">
-<p data-start="3755" data-end="3791" class="">Go to your repository’s <strong data-start="3779" data-end="3787">Wiki</strong> tab</p>
-</li>
-<li data-start="3792" data-end="3813" class="">
-<p data-start="3795" data-end="3813" class="">Click <strong data-start="3801" data-end="3813">New Page</strong></p>
-</li>
-<li data-start="3814" data-end="3840" class="">
-<p data-start="3817" data-end="3840" class="">Name it <code data-start="3825" data-end="3840">Backend Setup</code></p>
-</li>
-<li data-start="3841" data-end="3878" class="">
-<p data-start="3844" data-end="3878" class="">Paste this entire Markdown content</p>
-</li>
-<li data-start="3879" data-end="3901" class="">
-<p data-start="3882" data-end="3901" class="">Click <strong data-start="3888" data-end="3901">Save Page</strong></p>
-</li>
-</ol>
